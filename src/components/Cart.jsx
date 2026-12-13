@@ -12,7 +12,7 @@ function Cart({cart}) {
           />
           <h3>{item.name}</h3>
           <p>{item.category}</p>
-          <p>₹{item.price}</p>
+          <p     className='productGridPrice'>₹{item.price}</p>
           <p>{item.description}</p>
         </div>
       ))}

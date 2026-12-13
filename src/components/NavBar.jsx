@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import './Navbar.css'
 import Home from './Home'
@@ -11,8 +11,12 @@ import Cart from './Cart'
 import DisplayProducts from './DisplayProducts'
 
 function NavBar() {
-    const [cart, setCart] = useState([]);
-
+    const [cart, setCart] = useState(()=>{
+        return JSON.parse(localStorage.getItem("cart")) || []
+    });
+    useEffect(() => {
+        localStorage.setItem('cart', JSON.stringify(cart));
+    }, [cart])
     const navigate = useNavigate();
     function inputText() {
         const inputData = document.getElementById("search").value

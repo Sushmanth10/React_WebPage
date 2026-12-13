@@ -35,7 +35,7 @@ function Home() {
         />
         <div className="home-hero__overlay" />
         <div className="home-hero__content">
-          <p className="home-eyebrow">Coffee, bakes &amp; ocean air</p>
+          <p className="home-eyebrow">Coffee, bakes & ocean air</p>
           <h1 id="home-title">
             Your favorite <em>moment</em>, served daily.
           </h1>
@@ -70,7 +70,7 @@ function Home() {
           </div>
         </div>
         <div className="home-story__content">
-          <p className="home-eyebrow home-eyebrow--dark">Welcome to Shore &amp; Soul</p>
+          <p className="home-eyebrow home-eyebrow--dark">Welcome to Shore & Soul</p>
           <h2>A little corner of calm, brewed with care.</h2>
           <p>
             We started with a simple idea: create a place where good coffee,
@@ -105,7 +105,7 @@ function Home() {
             <img src={Cafe} alt="Warm cafe storefront with a cozy window" />
             <div className="home-menu__feature-content">
               <span>House favorite</span>
-              <h3>The Shore &amp; Soul blend</h3>
+              <h3>The Shore & Soul blend</h3>
               <p>
                 Chocolate, caramel and a bright citrus finish. A smooth roast
                 made for every time of day.

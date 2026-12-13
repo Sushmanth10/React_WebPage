@@ -43,7 +43,7 @@ const bakeryProducts = {
       name: "Sea Salt Latte",
       category: "Coffee",
       type: "Latte",
-      price: "₹399",
+      price: "399",
       inStock: true,
       description: "Silky espresso, steamed milk and a delicate sea-salt finish."
     },
@@ -53,7 +53,7 @@ const bakeryProducts = {
       name: "Sunset Cold Brew",
       category: "Coffee",
       type: "Cold Brew",
-      price: "₹449",
+      price: "449",
       inStock: true,
       description: "Slow-steeped coffee with vanilla cream and orange zest."
     },
@@ -63,7 +63,7 @@ const bakeryProducts = {
       name: "Coconut Mocha",
       category: "Coffee",
       type: "Mocha",
-      price: "₹349",
+      price: "349",
       inStock: true,
       description: "Rich chocolate and espresso softened with creamy coconut."
     },
@@ -73,7 +73,7 @@ const bakeryProducts = {
       name: "Coastal Cappuccino",
       category: "Coffee",
       type: "Cappuccino",
-      price: "₹279",
+      price: "279",
       inStock: true,
       description: "A classic cappuccino with a light, airy foam and cocoa dust."
     }
@@ -87,7 +87,7 @@ const bakeryProducts = {
       name: "Butter Croissant",
       category: "Pastries",
       type: "Croissant",
-      price: "375",
+      price: 375,
       inStock: true,
       description: "Flaky, golden layers made with real butter."
     },
@@ -97,7 +97,7 @@ const bakeryProducts = {
       name: "Cheese Danish",
       category: "Pastries",
       type: "Danish",
-      price: 4.50,
+      price: 450,
       inStock: true,
       description: "Flaky pastry filled with creamy sweet cheese."
     },
@@ -107,7 +107,7 @@ const bakeryProducts = {
       name: "Apple Turnover",
       category: "Pastries",
       type: "Turnover",
-      price: 4.25,
+      price: 425,
       inStock: true,
       description: "Spiced apple filling folded in crisp puff pastry."
     },
@@ -117,7 +117,7 @@ const bakeryProducts = {
       name: "Chocolate Éclair",
       category: "Pastries",
       type: "Choux",
-      price: 4.95,
+      price: 495,
       inStock: true,
       description: "Choux pastry filled with cream and topped with chocolate."
     },
@@ -127,7 +127,7 @@ const bakeryProducts = {
       name: "Morning Croissant",
       category: "Pastries",
       type: "Croissant",
-      price: "₹349",
+      price: 349,
       inStock: true,
       description: "Buttery, flaky and baked fresh every morning."
     }
@@ -141,7 +141,7 @@ const bakeryProducts = {
       name: "Veg Puff",
       category: "Snacks",
       type: "Puff",
-      price: 2.95,
+      price: 295,
       inStock: true,
       description: "Spiced vegetable filling wrapped in flaky puff pastry."
     },
@@ -151,7 +151,7 @@ const bakeryProducts = {
       name: "Chicken Puff",
       category: "Snacks",
       type: "Puff",
-      price: 3.50,
+      price: 350,
       inStock: true,
       description: "Savory chicken filling baked in golden puff pastry."
     },
@@ -161,7 +161,7 @@ const bakeryProducts = {
       name: "Garlic Breadsticks",
       category: "Snacks",
       type: "Breadstick",
-      price: 4.95,
+      price: 495,
       inStock: true,
       description: "Soft breadsticks brushed with garlic butter and herbs."
     },
@@ -171,7 +171,7 @@ const bakeryProducts = {
       name: "Cheese Sandwich",
       category: "Snacks",
       type: "Sandwich",
-      price: 5.25,
+      price: 525,
       inStock: true,
       description: "Grilled sandwich with melted cheese and herbs."
     },
@@ -181,7 +181,7 @@ const bakeryProducts = {
       name: "Coastal Veg Puff",
       category: "Snacks",
       type: "Puff",
-      price: 149,
+      price: 249,
       inStock: true,
       description: "Spiced vegetables wrapped in crisp, golden puff pastry."
     },
@@ -191,7 +191,7 @@ const bakeryProducts = {
       name: "Herbed Chicken Puff",
       category: "Snacks",
       type: "Puff",
-      price: 189,
+      price: 389,
       inStock: true,
       description: "Tender chicken and herbs baked inside flaky puff pastry."
     },
@@ -201,7 +201,7 @@ const bakeryProducts = {
       name: "Garlic Butter Breadsticks",
       category: "Snacks",
       type: "Breadstick",
-      price: 199,
+      price: 399,
       inStock: true,
       description: "Soft breadsticks brushed with garlic butter and fresh herbs."
     },
@@ -225,7 +225,7 @@ const bakeryProducts = {
       name: "Classic Belgian Waffle",
       category: "Waffles",
       type: "Belgian",
-      price: 6.50,
+      price: 349,
       inStock: true,
       description: "Crisp Belgian waffle served with maple syrup."
     },
@@ -235,7 +235,7 @@ const bakeryProducts = {
       name: "Chocolate Waffle",
       category: "Waffles",
       type: "Sweet",
-      price: 7.25,
+      price: 425,
       inStock: true,
       description: "Waffle topped with chocolate sauce and whipped cream."
     },
@@ -245,7 +245,7 @@ const bakeryProducts = {
       name: "Strawberry Waffle",
       category: "Waffles",
       type: "Fruit",
-      price: 7.50,
+      price: 650,
       inStock: true,
       description: "Waffle topped with fresh strawberries and cream."
     }
@@ -259,7 +259,7 @@ const bakeryProducts = {
       name: "Sourdough Loaf",
       category: "Breads",
       type: "Artisan",
-      price: 6.50,
+      price: 650,
       inStock: true,
       description: "Crusty artisan bread with a tangy, chewy interior."
     },
@@ -269,7 +269,7 @@ const bakeryProducts = {
       name: "Baguette",
       category: "Breads",
       type: "French",
-      price: 4.00,
+      price: 400,
       inStock: true,
       description: "Classic French bread with a crisp crust and soft crumb."
     },
@@ -279,7 +279,7 @@ const bakeryProducts = {
       name: "Whole Wheat Bread",
       category: "Breads",
       type: "Sandwich",
-      price: 5.25,
+      price: 525,
       inStock: true,
       description: "Hearty sandwich loaf made with 100% whole wheat flour."
     },
@@ -323,7 +323,7 @@ const bakeryProducts = {
       name: "Chocolate Brownie Cake",
       category: "Cakes & Cupcakes",
       type: "Cake",
-      price: 14.99,
+      price: 1499,
       inStock: true,
       description: "Rich chocolate cake with a fudgy brownie base."
     },
@@ -333,7 +333,7 @@ const bakeryProducts = {
       name: "Red Velvet Cupcake",
       category: "Cakes & Cupcakes",
       type: "Cupcake",
-      price: 3.25,
+      price: 225,
       inStock: true,
       description: "Red velvet cake topped with cream cheese frosting."
     },
@@ -377,7 +377,7 @@ const bakeryProducts = {
       name: "Chocolate Chip Cookie",
       category: "Cookies & Biscuits",
       type: "Cookie",
-      price: 2.25,
+      price: 325,
       inStock: true,
       description: "Soft-baked cookie loaded with chocolate chips."
     },
@@ -387,7 +387,7 @@ const bakeryProducts = {
       name: "Butter Biscuit",
       category: "Cookies & Biscuits",
       type: "Biscuit",
-      price: 1.95,
+      price: 395,
       inStock: true,
       description: "Crisp, buttery biscuit with a light sweetness."
     }
@@ -401,7 +401,7 @@ const bakeryProducts = {
       name: "Blueberry Muffin",
       category: "Muffins & Donuts",
       type: "Muffin",
-      price: 3.50,
+      price: 350,
       inStock: true,
       description: "Moist muffin packed with fresh blueberries."
     },
@@ -411,7 +411,7 @@ const bakeryProducts = {
       name: "Glazed Donut",
       category: "Muffins & Donuts",
       type: "Donut",
-      price: 2.50,
+      price: 250,
       inStock: true,
       description: "Light yeast donut coated in a sweet sugar glaze."
     }
