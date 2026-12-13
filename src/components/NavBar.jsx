@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import './Navbar.css'
 import Home from './Home'
@@ -11,6 +11,8 @@ import Cart from './Cart'
 import DisplayProducts from './DisplayProducts'
 
 function NavBar() {
+    const [cart, setCart] = useState([]);
+
     const navigate = useNavigate();
     function inputText() {
         const inputData = document.getElementById("search").value
@@ -29,7 +31,13 @@ function NavBar() {
                             <input type="text" id='search' />&nbsp;&nbsp;
                             <button onClick={inputText}>Search</button>
                         </span>
-                        <span><Link className='LinkTag' to="/cart"><i className="fa-solid fa-cart-shopping"></i></Link></span>
+                        <span className='NavbarCart'>
+                            <Link className='LinkTag' to="/services/cart">
+                                <i className="fa-solid fa-cart-shopping">
+                                    <sup className='NavSup'>{cart.length}</sup>
+                                </i>
+                            </Link>
+                        </span>
                     </p>
                 </div>
             </nav>
@@ -40,11 +48,11 @@ function NavBar() {
                 <Route path='/contact' element={<><Contact /><footer><Footer /></footer></>} />
 
                 <Route path='/services' element={<><Services /><footer><Footer /></footer></>} >
-                    <Route index element={<DisplayProducts />}></Route>
-                    <Route path=":catergoryName" element={<DisplayProducts />} />
+                    <Route index element={<DisplayProducts cart={cart} setCart={setCart} />}></Route>
+                    <Route path=":catergoryName" element={<DisplayProducts cart={cart} setCart={setCart} />} />
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
-                <Route path='/cart' element={<><Cart /><footer><Footer /></footer></>} />
+                <Route path='/services/cart' element={<><Cart cart={cart} /><footer><Footer /></footer></>} />
             </Routes>
         </>
     )

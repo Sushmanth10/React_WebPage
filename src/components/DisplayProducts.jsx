@@ -3,10 +3,14 @@ import bakeryProducts from './Data/Data.js'
 import './DisplayProducts.css'
 import NotAvailable from './images/NotAvailable.png';
 
-function DisplayProducts() {
+function DisplayProducts({cart, setCart}) {
 
   const [searchParams] = useSearchParams();
   const searchValue = searchParams.get('search')
+
+  // function CartItems(i1,i2){
+  //   console.log(i1,i2)
+  // }
 
   const { catergoryName } = useParams();
   let data
@@ -41,9 +45,25 @@ function DisplayProducts() {
   if (searchValue) {
     const searchTerm = searchValue.trim().toLowerCase()
     data = data.filter((item) =>
+      // This returns the only specific searched product
       item.name.toLowerCase().includes(searchTerm) ||
+      // This returns the all products related to coffee or anything
       item.category.toLowerCase().includes(searchTerm)
     )
+  }
+
+  function cartItem(i) {
+    // It is Filtering the data with id
+    let obj = data.find((n) => n.id == (Number)(i));
+    // To check the data in cart was already added or not
+    let exist = cart.some((o) => o.id == obj.id);
+    if (exist) {
+      alert("This Product is already added!")
+    }
+    else {
+      alert("Product was added Successfully")
+      setCart([...cart, obj]);
+    }
   }
 
   if (data.length == 0) {
@@ -70,7 +90,7 @@ function DisplayProducts() {
           <p>{item.category}</p>
           <p>₹{item.price}</p>
           <p>{item.description}</p>
-          <button>Add to Cart</button>
+          <button onClick={() => (cartItem(item.id))}>Add to Cart</button>
         </div>
       ))}
     </div>

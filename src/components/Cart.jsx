@@ -1,9 +1,22 @@
 import React from 'react'
 
-function Cart() {
+function Cart({cart}) {
   return (
     <div>
-      <h1>Cart</h1>
+      <div className="product-grid">
+      {cart.map((item) => (
+        <div className='Cards' key={item.id}>
+          <img
+            src={typeof item.image === 'string' ? item.image : Object.values(item.image)[0]}
+            alt={item.name}
+          />
+          <h3>{item.name}</h3>
+          <p>{item.category}</p>
+          <p>₹{item.price}</p>
+          <p>{item.description}</p>
+        </div>
+      ))}
+    </div>
     </div>
   )
 }
