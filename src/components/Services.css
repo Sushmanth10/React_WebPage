@@ -1,0 +1,18 @@
+.services_div{
+    display: flex;
+    gap: 60px;
+    justify-content: space-around;
+    margin: 20px 0 0 30px;
+}
+
+.services_div p:hover{
+    cursor: pointer;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+}
+
+.NavlinkNames{
+    color: black;
+    text-decoration: none;
+}
