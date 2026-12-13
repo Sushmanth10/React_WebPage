@@ -1,0 +1,19 @@
+.FooterParent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 60px;
+  padding: 0 24px;
+  padding-top: 1%;
+  background-color: #152820;
+  box-sizing: border-box;
+  gap: 16px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+.FooterParent p{
+    color: #D5AA67;
+}
