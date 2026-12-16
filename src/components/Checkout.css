@@ -1,0 +1,113 @@
+.LogoHeading_div {
+    display: flex;
+    justify-content: space-between;
+    padding: 4vh 5vw 1vh 5vw;
+    border-bottom: 1px solid black;
+}
+
+.LogoHeading_logo {
+    font-size: 25px;
+    font-weight: 900;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: maroon;
+}
+
+
+.checkout-container {
+    display: flex;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    /* Crucial: Do NOT set overflow: hidden on this parent or body, 
+     as it breaks position: sticky */
+}
+
+.formGroup_emailInput {
+    width: 95%;
+    height: 8vh;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.input_SPan {
+    display: flex;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.inputName_input {
+    width: 45%;
+    height: 8vh;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.formGroup_emailInput1{
+    width: 28.5%;
+    height: 8vh;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.inputName_pincode {
+    width: 28.5%;
+    height: 8vh;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.checkout-form-section {
+    flex: 1.4;
+    /* Takes up ~60% width */
+}
+
+.Proceed_btn{
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+.Proceed_btn button{
+    width: 95%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00459E;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.order-summary-section {
+    flex: 1;
+    /* Takes up ~40% width */
+
+    /* Sticky magic */
+    position: sticky;
+    top: 2rem;
+    /* Distance from top of viewport when stuck */
+    align-self: flex-start;
+    /* Prevents the flex item from stretching to full height */
+
+    /* Handles the "scrolls down till its height limit" behavior */
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+}
+
+.summary-card {
+    background: #fafafa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column-reverse;
+    }
+
+    .order-summary-section {
+        position: static;
+        max-height: none;
+    }
+}

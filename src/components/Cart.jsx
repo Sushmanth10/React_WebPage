@@ -72,7 +72,8 @@ function Cart({ cart, setCart }) {
             <button className='btn_cart1'>
               <Link className="LinkTag" to="/services">Update Cart</Link>
             </button>
-            <button className='btn_cart2'>Check Out</button>
+            <button className='btn_cart2'>
+              <Link to="/services/cart/checkout">Check Out</Link></button>
           </div>
         </div>
       </div>

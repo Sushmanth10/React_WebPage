@@ -11,6 +11,7 @@ import Cart from './Cart'
 import DisplayProducts from './DisplayProducts'
 import { ErrorBoundary } from 'react-error-boundary'
 import FallBackComponent from './FallBackComponent'
+import Checkout from './Checkout'
 
 function NavBar() {
     const [cart, setCart] = useState(() => {
@@ -67,6 +68,7 @@ function NavBar() {
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
                 <Route path='/services/cart' element={<><Cart cart={cart} setCart={setCart} /><footer><Footer /></footer></>} />
+                <Route path='/services/cart/checkout' element={<Checkout cart={cart} />} />
             </Routes>
         </>
     )
