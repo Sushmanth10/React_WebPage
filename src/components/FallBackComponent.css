@@ -1,0 +1,13 @@
+.FallBackParent {
+    display: grid;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+}
+
+.FallBackParent img {
+    display: block;
+    height: auto;
+    width: 100%;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.18));
+}

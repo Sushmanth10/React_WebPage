@@ -2,15 +2,13 @@ import { useParams, useSearchParams, Link } from 'react-router-dom'
 import bakeryProducts from './Data/Data.js'
 import './DisplayProducts.css'
 import NotAvailable from './images/NotAvailable.png';
+import { toast } from 'react-toastify';
 
 function DisplayProducts({cart, setCart}) {
 
   const [searchParams] = useSearchParams();
   const searchValue = searchParams.get('search')
 
-  // function CartItems(i1,i2){
-  //   console.log(i1,i2)
-  // }
 
   const { catergoryName } = useParams();
   let data
@@ -58,11 +56,11 @@ function DisplayProducts({cart, setCart}) {
     // To check the data in cart was already added or not
     let exist = cart.some((o) => o.id == obj.id);
     if (exist) {
-      alert("This Product is already added!")
+      toast.info("This Product is already added!")
     }
     else {
-      alert("Product was added Successfully")
-      setCart([...cart, obj]);
+      toast.success("Product was added Successfully")
+      setCart([...cart, { ...obj, quantity: 1 }]);
     }
   }
 
@@ -90,7 +88,10 @@ function DisplayProducts({cart, setCart}) {
           <p>{item.category}</p>
           <p className='productGridPrice'>₹{item.price}</p>
           <p>{item.description}</p>
-          <button onClick={() => (cartItem(item.id))}>Add to Cart</button>
+          <button onClick={() => {
+            cartItem(item.id);
+            // toast.success("Added to cart!");
+            }}>Add to Cart</button>
         </div>
       ))}
     </div>

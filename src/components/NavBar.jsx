@@ -9,9 +9,11 @@ import ErrorPage from './ErrorPage'
 import Footer from './Footer'
 import Cart from './Cart'
 import DisplayProducts from './DisplayProducts'
+import { ErrorBoundary } from 'react-error-boundary'
+import FallBackComponent from './FallBackComponent'
 
 function NavBar() {
-    const [cart, setCart] = useState(()=>{
+    const [cart, setCart] = useState(() => {
         return JSON.parse(localStorage.getItem("cart")) || []
     });
     useEffect(() => {
@@ -52,11 +54,19 @@ function NavBar() {
                 <Route path='/contact' element={<><Contact /><footer><Footer /></footer></>} />
 
                 <Route path='/services' element={<><Services /><footer><Footer /></footer></>} >
-                    <Route index element={<DisplayProducts cart={cart} setCart={setCart} />}></Route>
-                    <Route path=":catergoryName" element={<DisplayProducts cart={cart} setCart={setCart} />} />
+                    <Route index element={
+                        // <ErrorBoundary fallback={<FallBackComponent/>}>
+                            <DisplayProducts cart={cart} setCart={setCart} />
+                        // </ErrorBoundary>
+                    }></Route>
+                    <Route path=":catergoryName" element={
+                        // <ErrorBoundary fallback={<FallBackComponent/>}>
+                            <DisplayProducts cart={cart} setCart={setCart} />
+                        // </ErrorBoundary>
+                    } />
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
-                <Route path='/services/cart' element={<><Cart cart={cart} /><footer><Footer /></footer></>} />
+                <Route path='/services/cart' element={<><Cart cart={cart} setCart={setCart} /><footer><Footer /></footer></>} />
             </Routes>
         </>
     )
