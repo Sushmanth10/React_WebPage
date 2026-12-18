@@ -1,16 +1,20 @@
-import React from 'react'
-// import {navigate, useNavigate} from 'react-router-dom'
-import { Link, NavLink,useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
+import error from './images/OopsTryAgain.png'
+import './ErrorPage.css'
+
 
 
 function ErrorPage() {
-  const naviagte = useNavigate();
+  const navigate = useNavigate();
 
   return (
-    <div>
-      <h1>404 Error found</h1>
-      <button onClick={()=>{naviagte('/services')}}>Go Back</button>
-    </div>
+    <>
+      <div className="errorPage">
+        <img src={error} alt="" />
+        <button onClick={() => navigate('/services')}>Go Back</button>
+        <p>404 Error found</p>
+      </div>
+    </>
   )
 }
 

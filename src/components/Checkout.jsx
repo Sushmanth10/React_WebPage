@@ -1,5 +1,6 @@
 import './Checkout.css';
 import { Link } from 'react-router-dom';
+import Sea from './images/seaBeachBackground.jpg'
 
 
 
@@ -12,9 +13,15 @@ export default function Checkout({ cart }) {
     );
     return (
         <>
-            <div className='LogoHeading_div'>
-                <p className='LogoHeading_logo'>SHORE & SOUL</p>
-                <p><Link className='LinkTag' to="/services/cart"><i className="fa-solid fa-bag-shopping"></i></Link></p>
+            <div className="LogoHeading_div">
+                <div className="LogoHeading_logo">
+                    <img className="SeaBackgroundImg" src={Sea} alt="" />
+                    <span>SHORE & SOUL</span>
+                </div>
+
+                <Link className="LinkTag" to="/services/cart">
+                    <i className="fa-solid fa-bag-shopping"></i>
+                </Link>
             </div>
             <div className="checkout-container">
                 <div className="checkout-form-section">
@@ -36,7 +43,7 @@ export default function Checkout({ cart }) {
                                 <input className='inputName_input' type="" placeholder='First Name' />
                                 <input className='inputName_input' type="text" placeholder='Last Name' />
                             </span>
-                            <input className='formGroup_emailInput' type="email" placeholder="Address" />
+                            <input className='formGroup_emailInput' type="email" placeholder="Address" /><br /><br />
                             <input className='formGroup_emailInput' type="email" placeholder="Apartment, suite, etc. (optional)" />
                             <span className='input_SPan'>
                                 <input className='inputName_pincode' type="" placeholder="City" />
@@ -80,8 +87,8 @@ export default function Checkout({ cart }) {
                         <h4>Payment</h4>
                         <p>All transactions are secure and encrypted.</p>
                         <div>
-                            <input type="radio" />Amazon Pay <br />
-                            <input type="radio" />COD
+                            <input type="radio" />&nbsp;&nbsp;&nbsp;Amazon Pay <br />
+                            <input type="radio" />&nbsp;&nbsp;&nbsp;COD
                         </div><br />
                         <div className='Proceed_btn'>
                             <button>Proceed</button>
@@ -113,6 +120,7 @@ export default function Checkout({ cart }) {
                         <div className="total">
                             <strong>Total: ₹{totalAmount}</strong>
                         </div>
+
                     </div>
                 </aside>
             </div>

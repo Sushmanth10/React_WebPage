@@ -173,6 +173,40 @@
 }
 
 .btn_cart2 {
+  /* border: 1px solid grey;
+  height: auto;
+  width: auto;
+  padding: 15px 30px;
+  background-color: #665e55;
+  color: white;
+  font-size: 20px;
+  box-shadow: 5px 5px 10px 1px grey;
+  font-weight: 600; */
+  border: none;
+
+}
+
+.SubTotal_basic_text {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #665e55;
+}
+
+.subtotal_rs {
+  font-size: 25px;
+  color: black;
+}
+
+.subtotal_total {
+  font-size: 30px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.CheckOut_Btn {
+  /* color: white; */
+  text-decoration: none;
+  /* background-color: #665e55; */
   border: 1px solid grey;
   height: auto;
   width: auto;
@@ -182,22 +216,14 @@
   font-size: 20px;
   box-shadow: 5px 5px 10px 1px grey;
   font-weight: 600;
-
 }
 
-.SubTotal_basic_text{
-  font-size: 20px;
-  font-weight: 600;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  color: #665e55;
+.btn_cart1:hover{
+  background-color: rgb(108, 6, 6);
+  color: white;
 }
 
-.subtotal_rs{
-  font-size: 25px;
-  color: black;
-}
-
-.subtotal_total{
-  font-size: 30px;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+.CheckOut_Btn:hover {
+  background-color: #14231d;
+  color: #d5a85f;
 }
