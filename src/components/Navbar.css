@@ -4,11 +4,12 @@
 
 .parent_div {
     width: 100%;
-    height: auto;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-content: center;
-    column-gap: 130px;
+    align-items: center;
+    gap: 12px 130px;
+    padding: 10px 24px;
     background-color: #152820;
 }
 
@@ -16,12 +17,56 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 15px;
+    margin: 0;
 }
 
 .innerChild {
     display: flex;
-    column-gap: 50px;
+    column-gap: 24px;
+}
+
+.innerChild span:first-child {
+    display: flex;
+    align-items: center;
+}
+
+.innerChild input {
+    min-width: 0;
+    width: clamp(120px, 18vw, 220px);
+}
+
+@media (max-width: 768px) {
+    .parent_div {
+        gap: 8px 28px;
+        padding: 12px 16px;
+    }
+
+    .innerChild {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .parent_div {
+        column-gap: 18px;
+    }
+
+    .LinkTag {
+        font-size: 16px;
+    }
+
+    .innerChild span:first-child {
+        flex: 1;
+    }
+
+    .innerChild input {
+        width: 100%;
+    }
+
+    .parent_div p span button {
+        width: 68px;
+    }
 }
 
 .LinkTag {

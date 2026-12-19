@@ -1,11 +1,12 @@
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
     gap: 30px;
-    padding: 24px;
+    padding: clamp(16px, 3vw, 24px);
 }
 
 .Cards {
+    min-width: 0;
     height: auto;
     border: 1px solid #d7d1c7;
     display: grid;

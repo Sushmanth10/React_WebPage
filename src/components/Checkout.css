@@ -1,7 +1,9 @@
 .LogoHeading_div {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    padding: 4vh 5vw 1vh 5vw;
+    gap: 16px;
+    padding: clamp(16px, 4vh, 32px) 5vw 16px;
     border-bottom: 1px solid black;
 }
 
@@ -10,6 +12,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    max-width: 60vw;
     min-width: 260px;
     height: 70px;
     overflow: hidden;
@@ -48,35 +51,36 @@
 }
 
 .formGroup_emailInput {
-    width: 95%;
-    height: 8vh;
+    width: 100%;
+    min-height: 52px;
     border-radius: 10px;
     border: 1px solid grey;
 }
 
 .input_SPan {
     display: flex;
+    flex-wrap: wrap;
     gap: 30px;
     padding: 20px 0;
 }
 
 .inputName_input {
-    width: 45%;
-    height: 8vh;
+    width: min(45%, 220px);
+    min-height: 52px;
     border-radius: 10px;
     border: 1px solid grey;
 }
 
 .formGroup_emailInput1{
     width: 28.5%;
-    height: 8vh;
+    min-height: 52px;
     border-radius: 10px;
     border: 1px solid grey;
 }
 
 .inputName_pincode {
     width: 28.5%;
-    height: 8vh;
+    min-height: 52px;
     border-radius: 10px;
     border: 1px solid grey;
 }
@@ -133,12 +137,43 @@
 }
 
 @media (max-width: 768px) {
+    .LogoHeading_div {
+        padding-inline: 16px;
+    }
+
+    .LogoHeading_logo {
+        min-width: 0;
+        width: min(290px, 70vw);
+        height: 60px;
+    }
+
+    .LogoHeading_logo span {
+        font-size: clamp(20px, 7vw, 28px);
+    }
+
     .checkout-container {
         flex-direction: column-reverse;
+        gap: 24px;
+        padding: 24px 16px;
     }
 
     .order-summary-section {
         position: static;
         max-height: none;
+    }
+
+    .input_SPan {
+        gap: 12px;
+        width: 100%;
+    }
+
+    .inputName_input,
+    .inputName_pincode,
+    .formGroup_emailInput1 {
+        width: 100%;
+    }
+
+    .Proceed_btn button {
+        width: 100%;
     }
 }

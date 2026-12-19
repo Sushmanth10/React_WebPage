@@ -4,7 +4,7 @@
 
 .cart-grid {
   display: grid;
-  grid-template-columns: repeat(autofit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   gap: 24px;
   max-width: 1200px;
   margin: 0 auto;
@@ -124,7 +124,7 @@
   }
 
   .cart-card {
-    grid-template-columns: 110px 1fr;
+    grid-template-columns: 96px 1fr;
   }
 
   .cart-image-wrap {
@@ -153,13 +153,48 @@
 }
 
 .total_div_Containers {
-  padding: 60px 140px
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px clamp(16px, 8vw, 140px);
 }
 
 .btn_containers {
   display: flex;
+  flex-wrap: wrap;
   justify-content: end;
   gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .total_check {
+    text-align: start;
+  }
+
+  .total_div_Containers {
+    padding: 30px 16px 50px;
+  }
+
+  .btn_containers {
+    justify-content: stretch;
+  }
+
+  .btn_containers button,
+  .btn_cart1,
+  .CheckOut_Btn {
+    width: 100%;
+  }
+
+  .btn_cart1,
+  .btn_cart2 {
+    display: flex;
+  }
+
+  .btn_cart1 .LinkTag,
+  .CheckOut_Btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 }
 
 .btn_cart1 {

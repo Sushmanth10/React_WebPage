@@ -1,8 +1,24 @@
 .services_div{
     display: flex;
-    gap: 60px;
-    justify-content: space-around;
-    margin: 20px 0 0 30px;
+    flex-wrap: wrap;
+    gap: 14px 34px;
+    justify-content: center;
+    margin: 20px 16px;
+    text-align: center;
+}
+
+.services_div p {
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .services_div {
+        gap: 10px 18px;
+    }
+
+    .services_div p {
+        flex: 1 1 40%;
+    }
 }
 
 .services_div p:hover{

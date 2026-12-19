@@ -1,4 +1,3 @@
-import React from 'react'
 import error from './images/OopsTryAgain.png'
 import './FallBackComponent.css'
 
